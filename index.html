@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Clock</title>
+    <!-- Import a digital-style font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .clock-container {
+            text-align: center;
+        }
+        #time {
+            font-size: 120px;
+            font-weight: bold;
+            color: #00bfff; /* Deep Sky Blue */
+            /* This creates the glowing neon effect */
+            text-shadow: 
+                0 0 10px #00bfff,
+                0 0 20px #00bfff,
+                0 0 30px #00bfff,
+                0 0 40px #00bfff;
+        }
+        #date {
+            font-size: 24px;
+            color: #ccc;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="clock-container">
+        <div id="time">00:00:00 AM</div>
+        <div id="date">Monday, January 1, 2024</div>
+    </div>
+
+    <!-- The script that powers the clock -->
+    <script src="script.js"></script>
+
+</body>
+</html>
